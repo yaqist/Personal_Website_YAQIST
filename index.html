@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOMEPAGE | Yaqees</title>
+    
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* ANIMASI MASUK (FADE IN) */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff5f7; 
+            color: #444;
+            line-height: 1.6;
+            animation: fadeIn 1s ease-out; /* Website masuk dengan smooth */
+        }
+
+        /* HEADER - Saya tambah gradient sikit biar nampak mahal */
+        .header-banner { 
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4); /* Gradient Pink */
+            padding: 50px 0;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            margin-bottom: 20px;
+        }
+
+        .header-text { 
+            margin: 0; 
+            font-size: 40px; 
+            letter-spacing: 4px; 
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* HERO SECTION - Cantikkan font */
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            /* Background transparent je supaya nampak bersih */
+            background: transparent; 
+            margin-bottom: 10px;
+        }
+        .hero h1 {
+            color: #d02090;
+            font-size: 3em;
+            margin-bottom: 5px;
+        }
+        .hero p {
+            color: #888;
+            font-size: 1.2em;
+            letter-spacing: 1px;
+        }
+
+        /* CONTAINER UTAMA - Jadikan macam Kad Putih Besar */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto 50px auto; /* Jarak bawah */
+            display: flex;
+            flex-wrap: wrap;
+            padding: 40px;
+            gap: 50px;
+            align-items: center;
+            background: white; /* Kotak putih */
+            border-radius: 30px; /* Bucu bulat */
+            box-shadow: 0 15px 35px rgba(255, 182, 193, 0.25); /* Bayang lembut */
+            border: 2px solid white;
+        }
+
+        .text-section { flex: 1; min-width: 300px; }
+        .text-section h1 { 
+            color: #ff69b4; 
+            font-size: 32px;
+            margin-bottom: 5px; 
+        }
+        .text-section h2 { 
+            margin-top: 0; 
+            color: #d02090; 
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        .text-section p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        /* IMAGE SECTION */
+        .image-section { 
+            flex: 1; 
+            min-width: 300px; 
+            text-align: center; 
+        }
+        
+        .image-section img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 20px;
+            border: 8px solid #ffe4e1; /* Border pink lembut */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.4s ease; /* Untuk animasi hover */
+        }
+
+        /* Bila mouse tunjuk gambar, dia senget sikit - CUTE! */
+        .image-section img:hover {
+            transform: rotate(2deg) scale(1.02);
+            border-color: #ff69b4;
+        }
+
+        .image-section h3 {
+            color: #888;
+            margin-top: 20px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* SOCIAL BUTTONS */
+        .social { margin-top: 15px; }
+        .social a {
+            display: inline-block;
+            margin: 5px;
+            padding: 12px 25px;
+            background: #ff69b4;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px; /* Lebih bulat */
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+        }
+        .social a:hover { 
+            background: #d02090; 
+            transform: translateY(-5px); /* Naik atas sikit */
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.5);
+        }
+
+        /* QUOTES - Bagi frame */
+        .quotes {
+            text-align: center;
+            font-style: italic;
+            font-size: 18px;
+            color: #d02090;
+            margin: 40px auto;
+            padding: 30px;
+            max-width: 800px;
+            border: 2px dashed #ffb6c1; /* Garis putus-putus */
+            background: #fff0f5; /* Background pink sangat cair */
+            border-radius: 20px;
+        }
+
+        /* JANGAN UBAH INI!
+           NAVBAR DAN FOOTER KEKAL SAMA SEPERTI PERMINTAAN 
+        */
+        .footer {
+            background: hotpink;
+            text-align: center;
+            padding: 10px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    
+<div class="header-banner"> 
+    <h1 class="header-text"> WELCOME </h1>
+</div>
+
+<div class="navbar">
+    <a href="index.html"> Home </a>
+    <a href="aboutme.html"> About me </a>
+    <a href="family.html"> My Family </a>
+    <a href="education.html"> Education </a>
+    <a href="friends.html"> Friends </a>
+    <a href="favourites.html"> Favourites </a>
+    <a href="gallery.html"> Gallery </a>
+    <a href="experience.html"> Experience </a>
+</div> 
+
+<div class="hero">
+    <h1>Yaqees's Personal Space</h1>
+    <p>✨ Life, Memories, & Everything In Between ✨</p>
+</div>
+
+<div class="container">
+    <div class="text-section">
+        <h1>HELLO THERE! 👋</h1>
+        <h2>I'm Alya Qistina</h2>
+
+        <p>Assalamualaikum and Hi! Welcome to my little corner on the internet.</p>
+        <p>Here, I will share my story—from my background and education to the hobbies and things I love most in this world.</p>
+        <p>Explore each section to learn more about who I am. Hope you enjoy your stay!</p>
+    </div>
+
+    <div class="image-section">
+        <img src="image/gambar1.jpeg" alt="Yaqees Profile Picture">
+        <h3>Reach Me Here</h3>
+        <div class="social">
+            <a href="https://www.instagram.com/qstttyy?igsh=MTk4YXJsa3NxMmJpcA%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@whosqsty_?_r=1&_t=ZS-92VYGJWx6bh" target="_blank">Tiktok</a>
+        </div>
+    </div>
+</div>
+
+<div class="quotes">
+    <p>"Enjoy every moment, because every second is a memory in the making."</p>
+</div>
+
+<footer class="footer">
+    <p> &copy; 2026 Alya Qistina | My Personal Website </p>
+</footer>
+
+</body>
+</html>

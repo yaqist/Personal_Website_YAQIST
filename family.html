@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> My Family </title>
+    <link rel="stylesheet" href="styles.css">
+    <style> 
+        /* Hiasan tambahan khusus untuk page Family */
+        body {
+            background-color: #fff5f7; 
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+        }
+
+        .family-header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .family-header h1 {
+            font-size: 48px;
+            color: maroon;
+            margin-bottom: 15px;
+        }
+
+        .parents-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .parent-card {
+            text-align: center;
+            width: 260px;
+            padding: 25px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .parent-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .parent-card img {
+            object-fit: cover;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 5px solid #ffb6c1;
+        }
+
+        .siblings-wrapper {
+            max-width: 850px;
+            margin: 40px auto 60px;
+            gap: 14px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            padding: 0 20px;
+        }
+
+        .siblings-wrapper img {
+            height: 150px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .siblings-wrapper img:hover {
+            transform: scale(1.1);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        /* FOOTER SEBIJI MACAM ABOUT ME */
+        .footer {
+            background: hotpink;
+            text-align: center;
+            padding: 10px;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html"> Home </a>
+    <a href="aboutme.html"> About me </a>
+    <a href="family.html"> My Family </a>
+    <a href="education.html"> Education </a>
+    <a href="friends.html"> Friends </a>
+    <a href="favourites.html"> Favourites </a>
+    <a href="gallery.html"> Gallery </a>
+    <a href="experience.html"> Experience </a>
+</div> 
+
+<div class="family-header">
+    <h1> MY FAMILY </h1>
+</div> 
+
+<div class="parents-wrapper">
+    <div class="parent-card">
+        <img src="image/family3.jpg">
+        <h3> My Father </h3>
+        <p> He is a very hardworking man. I love him so much! </p>
+    </div>
+
+    <div class="parent-card">
+        <img src="image/mother.jpg">
+        <h3> My Mother </h3>
+        <p> She is the world to me. Without her, I couldn't live. </p>
+    </div>
+</div>
+
+<div class="family-header">
+    <h2 style="color: maroon;"> Precious Memories </h2>
+</div>
+
+<div class="siblings-wrapper">
+    <img src="image/family1.jpg">
+    <img src="image/family5.jpg">
+    <img src="image/family7.jpg">
+    <img src="image/father2.jpg">
+    <img src="image/family6.jpg">
+    <img src="image/family4.jpg">
+</div>
+
+<footer class="footer">
+    <p>&copy; 2025 Alya Qistina | My Personal Website</p>
+</footer>
+
+</body>
+</html>

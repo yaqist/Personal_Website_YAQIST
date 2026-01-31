@@ -1,0 +1,170 @@
+/* Import Font dari Google supaya nampak moden */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff0f5; /* Lavender Blush (Pink sangat lembut) */
+    color: #444;
+    overflow-x: hidden;
+}
+
+/* HEADER BANNER */
+.header-banner {
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+}
+
+.header-text {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background: #333; /* Warna gelap supaya butang pink nampak menyerlah */
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+    color: #ffb6c1;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: white;
+    background: #ff69b4;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    margin-bottom: 40px;
+    border-bottom: 2px dashed #ffb6c1;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #ff1493;
+}
+
+/* CONTAINER LAYOUT */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    gap: 50px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.text-section {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+.text-section h1 {
+    font-size: 45px;
+    color: #ff69b4;
+    margin-bottom: 0;
+}
+
+.text-section h2 {
+    font-size: 25px;
+    color: #db7093;
+    margin-top: 0;
+    font-weight: 300;
+}
+
+/* IMAGE & SOCIAL SECTION */
+.image-section {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 50% 50% 20% 20%; /* Bentuk unik sedikit */
+    border: 10px solid #fff0f5;
+    box-shadow: 0 15px 25px rgba(255, 105, 180, 0.2);
+    transition: transform 0.5s ease;
+}
+
+.image-section img:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+.social {
+    margin-top: 25px;
+}
+
+.social a {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 25px;
+    background: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+    transition: 0.3s ease;
+}
+
+.social a:hover {
+    background: #333;
+    transform: translateY(-5px);
+}
+
+/* QUOTES SECTION */
+.quotes {
+    text-align: center;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    border-left: 5px solid #ff69b4;
+    font-style: italic;
+    font-size: 22px;
+    color: #555;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.02);
+}
+
+/* FOOTER */
+.footer {
+    background: #ffb6c1;
+    color: #c71585;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+    font-weight: 600;
+    border-top: 4px solid #ff69b4;
+}
